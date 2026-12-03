@@ -263,8 +263,16 @@ href="https://github.com/antonvladyka/neuralnetworksanddeeplearning.com.pdf">git
 (например, «выход» вместо «output»).</p></li>
 <li><p><strong>Код.</strong> В листингах переведены комментарии и строки
 документации, а сам код оставлен как в оригинале. Код книги написан для
-Python 2.7. Если вы работаете с Python 3, воспользуйтесь портом <a
-href="https://github.com/unexploredtest/neural-networks-and-deep-learning">github.com/unexploredtest/neural-networks-and-deep-learning</a>.</p></li>
+Python 2.7. Исходный репозиторий автора с кодом и данными
+(<code>mnielsen/neural-networks-and-deep-learning</code>) удалён с
+GitHub, поэтому все ссылки на код в переводе ведут на его форк <a
+href="https://github.com/unexploredtest/neural-networks-and-deep-learning">github.com/unexploredtest/neural-networks-and-deep-learning</a>.
+Структура файлов и данные (<code>data/mnist.pkl.gz</code>) в нём те же,
+но код адаптирован под Python 3.8–3.10, поэтому в мелочах отличается от
+листингов книги: <code>print()</code> вместо <code>print</code>,
+<code>range</code> вместо <code>xrange</code>, <code>pickle</code>
+вместо <code>cPickle</code> и т. п. Для <code>network3.py</code>
+по-прежнему нужен Theano.</p></li>
 <li><p><strong>Иллюстрации.</strong> Графики, построенные прямо в LaTeX,
 переведены. Растровые рисунки (схемы сетей, графики обучения) взяты с
 сайта книги, поэтому подписи на них остались на английском. Самые частые

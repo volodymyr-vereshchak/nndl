@@ -1500,9 +1500,9 @@ class="header-section-number">1.6</span> Реализация сети для
 Python (2.7) — всего 74 строки кода! Первым делом нужно получить данные
 MNIST. Если вы пользуетесь git, получить данные можно, клонировав
 репозиторий с кодом этой книги:</p>
-<pre><code>git clone https://github.com/mnielsen/neural-networks-and-deep-learning.git</code></pre>
+<pre><code>git clone https://github.com/unexploredtest/neural-networks-and-deep-learning.git</code></pre>
 <p>Если вы не пользуетесь git, данные и код можно скачать <a
-href="https://github.com/mnielsen/neural-networks-and-deep-learning/archive/master.zip">здесь</a>.</p>
+href="https://github.com/unexploredtest/neural-networks-and-deep-learning/archive/master.zip">здесь</a>.</p>
 <p>Кстати, описывая данные MNIST раньше, я говорил, что они разделены на
 60 000 обучающих и 10 000 тестовых изображений. Таково официальное
 описание MNIST. На самом деле мы разделим данные немного иначе. Тестовые
@@ -1675,7 +1675,7 @@ class="math inline">\(\sigma\)</span>, и
 строки документации, призванные облегчить его понимание. На самом деле в
 программе всего 74 непустые строки кода, не считая комментариев. Весь
 код можно найти на GitHub <a
-href="https://github.com/mnielsen/neural-networks-and-deep-learning/blob/master/src/network.py">здесь</a>.</p>
+href="https://github.com/unexploredtest/neural-networks-and-deep-learning/blob/master/src/network.py">здесь</a>.</p>
 <pre><code>&quot;&quot;&quot;
 network.py
 ~~~~~~~~~~
@@ -2042,7 +2042,7 @@ def vectorized_result(j):
 предполагаем, что это та цифра, чья средняя темнота ближе всего.
 Процедура простая и легко программируется, так что выписывать код я не
 буду — если интересно, он есть в <a
-href="https://github.com/mnielsen/neural-networks-and-deep-learning/blob/master/src/mnist_average_darkness.py">репозитории
+href="https://github.com/unexploredtest/neural-networks-and-deep-learning/blob/master/src/mnist_average_darkness.py">репозитории
 на GitHub</a>. Но это заметное улучшение по сравнению со случайным
 угадыванием: правильно распознаются 2225 из 10 000 тестовых изображений,
 то есть точность 22.25 процента.</p>
@@ -2061,7 +2061,7 @@ href="http://www.csie.ntu.edu.tw/~cjlin/libsvm/">LIBSVM</a>.</p>
 <p>Если запустить классификатор SVM из scikit-learn с настройками по
 умолчанию, он правильно распознаёт 9435 из 10 000 тестовых изображений.
 (Код доступен <a
-href="https://github.com/mnielsen/neural-networks-and-deep-learning/blob/master/src/mnist_svm.py">здесь</a>.)
+href="https://github.com/unexploredtest/neural-networks-and-deep-learning/blob/master/src/mnist_svm.py">здесь</a>.)
 Это большое улучшение по сравнению с наивным подходом, классифицирующим
 изображение по его темноте. По сути, SVM работает примерно так же
 хорошо, как наши нейронные сети, лишь чуть хуже. В следующих главах мы
